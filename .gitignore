@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Data — never commit market data to public repo
+market_data/
+*.csv
+
+# Tournament outputs — regenerated per run, contains synthetic-data results
+champion.json
+champion_history.csv
+leaderboard.csv
+holdout_access.log
+
+# Research notes — personal, not for the public repo
+research_log/
+
+# Claude Code session state
+.claude/
+
+# Secrets — .env should never be committed
+.env
+.env.*
+!.env.example
+*.key
+credentials.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Backups
+*_backup_*/
